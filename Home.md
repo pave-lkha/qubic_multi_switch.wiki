@@ -3,14 +3,23 @@
 В полётном листе этого майнера в поле "Доп. параметры конфигурации" внести параметры по аналогии с указанными:
 
 Простой вариант:
+
 -INIT_1 killall -I -w lolminer
+
 -INIT_2 killall -I -w apoolminer
+
 -INIT_3 nohup nvidia-smi dmon -s e -d 15
+
 -A_1 killall -I -w lolminer
+
 -A_2 cd /hive/miners/custom/apoolminer_hiveos
+
 -A_3 nohup apoolminer --algo qubic --account %WAL% --cpu-off --cpu-off-slave --gpu-off-slave --pool %POOL% --worker %WORKER_NAME% --mode 0
+
 -B_1 killall -I -w apoolminer
+
 -B_2 cd /hive/miners/lolminer/1.96
+
 -B_3 nohup lolMiner.exe --coin ZEL --pool ru.flux.herominers.com:1200 --user t1MhX3hzrVfhBYDb6KQUvDm4XLx5U52fAW7.%WORKER_NAME% --watchdog off
 
 Пояснение:
