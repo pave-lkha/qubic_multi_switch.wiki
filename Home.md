@@ -15,7 +15,8 @@
 -B_2 cd /hive/miners/lolminer/1.96<br>
 -B_3 nohup lolMiner.exe --coin ZEL --pool ru.flux.herominers.com:1200 --user t1MhX3hzrVfhBYDb6KQUvDm4XLx5U52fAW7.%WORKER_NAME% --watchdog off<br>
 
-Узнать установленные майнеры в hiveos: find /hive/miners -type f ! -name "*.*" ! -name "NOTE" ! -name "md5res" ! -name "custom-get" | sort -k 9
+_Узнать установленные майнеры в hiveos: find /hive/miners -type f ! -name "*.*" ! -name "NOTE" ! -name "md5res" ! -name "custom-get" | sort -k 9_
+
 ### Пояснение
 * INIT_#<br>
  команды запускаемые один раз при запуске (обязательный параметр)
