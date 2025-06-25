@@ -23,7 +23,13 @@
 -B_3 nohup lolMiner.exe --coin ZEL --pool ru.flux.herominers.com:1200 --user t1MhX3hzrVfhBYDb6KQUvDm4XLx5U52fAW7.%WORKER_NAME% --watchdog off
 
 Пояснение:
+* INIT_#
+ команды запускаемые один раз при запуске
+* A_#
+ команды запускаемые в простое
 * killall -I -w
 закрытие ожидающего майнера (обязательный параметр)
 * nohup nvidia-smi dmon -s e -d 15
  вывод ошибок
+* cd /hive/miners/custom/apoolminer_hiveos
+ переход в каталог (обязательный параметр для майнеров)
