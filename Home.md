@@ -15,7 +15,9 @@
 -B_2 cd /hive/miners/lolminer/1.96<br>
 -B_3 nohup lolMiner.exe --coin ZEL --pool ru.flux.herominers.com:1200 --user t1MhX3hzrVfhBYDb6KQUvDm4XLx5U52fAW7.%WORKER_NAME% --watchdog off<br>
 
-_Узнать установленные майнеры в hiveos:<br>find /hive/miners -type f ! -name "*.*" ! -name "NOTE" ! -name "md5res" ! -name "custom-get" | sort -k 9_
+_Узнать установленные майнеры в hiveos:<br>
+![image](https://github.com/user-attachments/assets/d7612b4f-3edd-41c9-a020-95096f23d6c5)
+find /hive/miners -type f ! -name "*.*" ! -name "NOTE" ! -name "md5res" ! -name "custom-get" | sort -k 9_
 
 ### Пояснение
 * INIT_#<br>
