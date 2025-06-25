@@ -47,7 +47,7 @@
 -A_4 nohup apoolminer --algo qubic --account %WAL% --cpu-off --cpu-off-slave --gpu-off-slave --pool %POOL% --worker %WORKER_NAME% --mode 1<br>
 -A_CPU cd /hive/miners/xmrig-new/xmrig/6.22.3<br>
 -A_CPU nohup xmrig --donate-level 1 -o ru.salvium.herominers.com:1230 -a rx/0 -u 
-SaLvs7gjaqvPtYgApb8q28UKnmTMzwU5Y9sEWpLXBZ9UAYu5DoJ5xEhX42hWv4pmn1TWRE56vYphVH9kEdRzUn8xGWucTfM2BBX.%WORKER_NAME% -t 1 --keepalive
+SaLvs7gjaqvPtYgApb8q28UKnmTMzwU5Y9sEWpLXBZ9UAYu5DoJ5xEhX42hWv4pmn1TWRE56vYphVH9kEdRzUn8xGWucTfM2BBX.%WORKER_NAME% -t 1 --keepalive<br>
 -B_3060 nvtool -i 0 --setcoreoffset 150 --setclocks 1807 --setmemoffset 900 --setpl 140<br>
 -B_2070 nvtool -i 1 --setcoreoffset 150 --setclocks 1300 --setmemoffset 1000 --setpl 105<br>
 -B_1 killall -I -w xmrig<br>
