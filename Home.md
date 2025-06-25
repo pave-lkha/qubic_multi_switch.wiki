@@ -55,7 +55,7 @@ SaLvs7gjaqvPtYgApb8q28UKnmTMzwU5Y9sEWpLXBZ9UAYu5DoJ5xEhX42hWv4pmn1TWRE56vYphVH9k
 -B_1 killall -I -w xmrig<br>
 -B_2 killall -I -w apoolminer<br>
 -B_3 cd /hive/miners/rigel/1.22.1<br>
--B_4 nohup rigel -d 0 -a octopus -o stratum+tcp://ru.conflux.herominers.com:1170 -u cfx:aambypeg4pc01smwkzneuvuef27jev4ua2rg9g89x8.%WORKER_NAME% --no-watchdog --no-tui --dag-reset-mclock off --fan-control _
+-B_4 nohup rigel -d 0 -a octopus -o stratum+tcp://ru.conflux.herominers.com:1170 -u cfx:aambypeg4pc01smwkzneuvuef27jev4ua2rg9g89x8.%WORKER_NAME% --no-watchdog --no-tui --dag-reset-mclock off --fan-control _<br>
 -B_5 nohup rigel -a quai -d 1 -o stratum+tcp://ru.quai.herominers.com:1185 -u 0x0061276a6D57B214D6DBF6790dAaf3126de36822.%WORKER_NAME% --no-watchdog --no-tui --dag-reset-mclock off --fan-control _<br>
 -B_CPU cd /hive/miners/custom/apoolminer_hiveos<br>
 -B_CPU nohup apoolminer --algo qubic_xmr --account %WAL% --thread-slave 1 --gpu-off --gpu-off-slave --pool %POOL% --worker %WORKER_NAME%<br>
