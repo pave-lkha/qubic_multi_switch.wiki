@@ -5,8 +5,7 @@
 
 ## Простой вариант
 
--INIT_1 killall -I -w lolminer
-
+-INIT_1 killall -I -w lolminer<br>
 -INIT_2 killall -I -w apoolminer
 
 -INIT_3 nohup nvidia-smi dmon -s e -d 15
