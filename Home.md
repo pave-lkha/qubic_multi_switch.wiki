@@ -23,7 +23,7 @@
 
 -B_3 nohup lolMiner.exe --coin ZEL --pool ru.flux.herominers.com:1200 --user t1MhX3hzrVfhBYDb6KQUvDm4XLx5U52fAW7.%WORKER_NAME% --watchdog off
 
-Пояснение:
+## Пояснение
 * INIT_#
  команды запускаемые один раз при запуске
 * A_#
@@ -37,6 +37,6 @@
 * cd /hive/miners/custom/каталог_майнера
  переход в каталог (обязательный параметр для майнеров)
 
-Пример полётного листа
+## Пример полётного листа
 
 ![image](https://github.com/user-attachments/assets/c8560e0f-a4a5-4023-b174-97f11e62534f)
