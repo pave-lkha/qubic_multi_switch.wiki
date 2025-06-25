@@ -35,46 +35,25 @@
 
 ## Полный вариант
 
--INIT_1 killall -I -w xmrig
-
--INIT_2 killall -I -w rigel
-
--INIT_3 killall -I -w apoolminer
-
--INIT_4 nohup nvidia-smi dmon -s e -d 15
-
--A_3060 nvtool -i 0 --setcoreoffset 150 --setclocks 1807 --setmemoffset 900 --setpl 140
-
--A_2070 nvtool -i 1 --setcoreoffset 150 --setclocks 1300 --setmemoffset 1000 --setpl 105
-
--A_1 killall -I -w apoolminer
-
--A_2 killall -I -w rigel
-
--A_3 cd /hive/miners/custom/apoolminer_hiveos
-
--A_4 nohup apoolminer --algo qubic --account %WAL% --cpu-off --cpu-off-slave --gpu-off-slave --pool %POOL% --worker %WORKER_NAME% --mode 1 --rest --port 5001 
-
--A_CPU cd /hive/miners/xmrig-new/xmrig/6.22.3
-
+-INIT_1 killall -I -w xmrig<br>
+-INIT_2 killall -I -w rigel<br>
+-INIT_3 killall -I -w apoolminer<br>
+-INIT_4 nohup nvidia-smi dmon -s e -d 15<br>
+-A_3060 nvtool -i 0 --setcoreoffset 150 --setclocks 1807 --setmemoffset 900 --setpl 140<br>
+-A_2070 nvtool -i 1 --setcoreoffset 150 --setclocks 1300 --setmemoffset 1000 --setpl 105<br>
+-A_1 killall -I -w apoolminer<br>
+-A_2 killall -I -w rigel<br>
+-A_3 cd /hive/miners/custom/apoolminer_hiveos<br>
+-A_4 nohup apoolminer --algo qubic --account %WAL% --cpu-off --cpu-off-slave --gpu-off-slave --pool %POOL% --worker %WORKER_NAME% --mode 1<br>
+-A_CPU cd /hive/miners/xmrig-new/xmrig/6.22.3<br>
 -A_CPU nohup xmrig --donate-level 1 -o ru.salvium.herominers.com:1230 -a rx/0 -u 
-
 SaLvs7gjaqvPtYgApb8q28UKnmTMzwU5Y9sEWpLXBZ9UAYu5DoJ5xEhX42hWv4pmn1TWRE56vYphVH9kEdRzUn8xGWucTfM2BBX.%WORKER_NAME% -t 1 --keepalive
-
--B_3060 nvtool -i 0 --setcoreoffset 150 --setclocks 1807 --setmemoffset 900 --setpl 140
-
--B_2070 nvtool -i 1 --setcoreoffset 150 --setclocks 1300 --setmemoffset 1000 --setpl 105
-
--B_1 killall -I -w xmrig
-
--B_2 killall -I -w apoolminer
-
--B_3 cd /hive/miners/rigel/1.22.1
-
+-B_3060 nvtool -i 0 --setcoreoffset 150 --setclocks 1807 --setmemoffset 900 --setpl 140<br>
+-B_2070 nvtool -i 1 --setcoreoffset 150 --setclocks 1300 --setmemoffset 1000 --setpl 105<br>
+-B_1 killall -I -w xmrig<br>
+-B_2 killall -I -w apoolminer<br>
+-B_3 cd /hive/miners/rigel/1.22.1<br>
 -B_4 nohup rigel -d 0 -a octopus -o stratum+tcp://ru.conflux.herominers.com:1170 -u cfx:aambypeg4pc01smwkzneuvuef27jev4ua2rg9g89x8.%WORKER_NAME% --no-watchdog --no-tui --dag-reset-mclock off --fan-control _
-
--B_5 nohup rigel -a quai -d 1 -o stratum+tcp://ru.quai.herominers.com:1185 -u 0x0061276a6D57B214D6DBF6790dAaf3126de36822.%WORKER_NAME% --no-watchdog --no-tui --dag-reset-mclock off --fan-control _
-
--B_CPU cd /hive/miners/custom/apoolminer_hiveos
-
--B_CPU nohup apoolminer --algo qubic_xmr --account %WAL% --thread-slave 1 --gpu-off --gpu-off-slave --pool %POOL% --worker %WORKER_NAME%
+-B_5 nohup rigel -a quai -d 1 -o stratum+tcp://ru.quai.herominers.com:1185 -u 0x0061276a6D57B214D6DBF6790dAaf3126de36822.%WORKER_NAME% --no-watchdog --no-tui --dag-reset-mclock off --fan-control _<br>
+-B_CPU cd /hive/miners/custom/apoolminer_hiveos<br>
+-B_CPU nohup apoolminer --algo qubic_xmr --account %WAL% --thread-slave 1 --gpu-off --gpu-off-slave --pool %POOL% --worker %WORKER_NAME%<br>
