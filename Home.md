@@ -7,7 +7,6 @@
 
 -INIT_1 killall -I -w lolminer<br>
 -INIT_2 killall -I -w apoolminer<br>
--INIT_3 nohup nvidia-smi dmon -s e -d 15<br>
 -A_1 killall -I -w lolminer<br>
 -A_2 cd /hive/miners/custom/apoolminer_hiveos<br>
 -A_3 nohup apoolminer --algo qubic --account %WAL% --cpu-off --cpu-off-slave --gpu-off-slave --pool %POOL% --worker %WORKER_NAME% --mode 0<br>
