@@ -14,14 +14,15 @@
 -B_3 nohup lolMiner.exe --coin ZEL --pool ru.flux.herominers.com:1200 --user t1MhX3hzrVfhBYDb6KQUvDm4XLx5U52fAW7.%WORKER_NAME% --watchdog off<br>
 
 ## Простой вариант c SRBMiner
--INIT_1 killall -I -w SRBMiner-MULTI
--INIT_2 killall -I -w apoolminer
--A_1 killall -I -w SRBMiner-MULTI
--A_2 cd /hive/miners/custom/apoolminer_hiveos
--A_3 nohup apoolminer --algo qubic --account %WAL% --cpu-off --cpu-off-slave --gpu-off-slave --pool %POOL% --worker %WORKER_NAME% --mode 0
--B_1 killall -I -w apoolminer
--B_2 cd /hive/miners/srbminer/2.9.4
--B_3 nohup SRBMiner-MULTI --algorithm progpow_quai --pool de.quai.herominers.com:1185 --wallet 0x0061276a6D57B214D6DBF6790dAaf3126de36822.%WORKER_NAME% --send-stales true --disable-gpu-tweaking --disable-gpu-watchdog --gpu-watchdog-disable-mode --disable-cpu
+
+-INIT_1 killall -I -w SRBMiner-MULTI<br>
+-INIT_2 killall -I -w apoolminer<br>
+-A_1 killall -I -w SRBMiner-MULTI<br>
+-A_2 cd /hive/miners/custom/apoolminer_hiveos<br>
+-A_3 nohup apoolminer --algo qubic --account %WAL% --cpu-off --cpu-off-slave --gpu-off-slave --pool %POOL% --worker %WORKER_NAME% --mode 0<br>
+-B_1 killall -I -w apoolminer<br>
+-B_2 cd /hive/miners/srbminer/2.9.4<br>
+-B_3 nohup SRBMiner-MULTI --algorithm progpow_quai --pool de.quai.herominers.com:1185 --wallet 0x0061276a6D57B214D6DBF6790dAaf3126de36822.%WORKER_NAME% --send-stales true --disable-gpu-tweaking --disable-gpu-watchdog --gpu-watchdog-disable-mode --disable-cpu<br>
 
 _Узнать установленные майнеры в hiveos:<br>
 ![image](https://github.com/user-attachments/assets/d7612b4f-3edd-41c9-a020-95096f23d6c5)
