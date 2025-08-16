@@ -25,7 +25,7 @@
 -B_3 nohup SRBMiner-MULTI --algorithm progpow_quai --pool de.quai.herominers.com:1185 --wallet 0x0061276a6D57B214D6DBF6790dAaf3126de36822.%WORKER_NAME% --send-stales true --disable-gpu-tweaking --disable-gpu-watchdog --gpu-watchdog-disable-mode --disable-cpu<br>
 
 _Узнать установленные майнеры в hiveos (List of installed miners):_ <br>
-<img width="444" height="75" alt="image" src="https://github.com/user-attachments/assets/18431e40-f8ba-4d99-b633-e1d57130481f" />
+<img width="444" height="75" alt="image" src="https://github.com/user-attachments/assets/18431e40-f8ba-4d99-b633-e1d57130481f" /><br>
 _find /hive/miners -type f ! -name "\*.\*" ! -name "NOTE" ! -name "md5res" ! -name "custom-get" | sort -k 9_
 
 ## Узнать установленные майнеры в hiveos (List of installed miners): <br>
