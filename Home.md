@@ -28,7 +28,7 @@ _Три полётных листа это нормальная ситуация
 
 ## Узнать установленные майнеры в hiveos (List of installed miners): <br>
 ![image](https://github.com/user-attachments/assets/d7612b4f-3edd-41c9-a020-95096f23d6c5)
-   _find /hive/miners -type f ! -name "\*.\*" ! -name "NOTE" ! -name "md5res" ! -name "custom-get" | sort -k 9_
+<br>_find /hive/miners -type f ! -name "\*.\*" ! -name "NOTE" ! -name "md5res" ! -name "custom-get" | sort -k 9_
 <br><br><img width="444" height="75" alt="image" src="https://github.com/user-attachments/assets/18431e40-f8ba-4d99-b633-e1d57130481f" /><br>
 
 ### Пояснение
