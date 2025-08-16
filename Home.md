@@ -49,7 +49,7 @@ _Три полётных листа это нормальная ситуация
 
 ![image](https://github.com/user-attachments/assets/c8560e0f-a4a5-4023-b174-97f11e62534f)
 
-## Полный вариант
+## Полный вариант (это пример)
 
 -INIT_1 killall -I -w xmrig<br>
 -INIT_2 killall -I -w rigel<br>
